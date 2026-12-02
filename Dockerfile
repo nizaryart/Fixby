@@ -3,7 +3,7 @@ WORKDIR /build
 COPY app/requirements.txt .
 RUN pip install --no-cache-dir --require-hashes --target /deps -r requirements.txt
 
-FROM gcr.io/distroless/python3-debian13:nonroot@sha256:806765f9f0863a1f36ce5f796983fed4eced9ec367e67e2f62f57f3e325c60b6
+FROM gcr.io/distroless/python3-debian13:nonroot@sha256:72de1dda9d4c52c370e2ef2d93c28e3e1a8193c92058b7dfa42bace38a83d114
 WORKDIR /srv
 ENV PYTHONPATH=/deps \
     PYTHONDONTWRITEBYTECODE=1 \
